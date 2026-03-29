@@ -1,0 +1,13 @@
+[project]
+name = "llm-deployment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=2.14.4",
+    "huggingface-hub>=0.36.2",
+    "pyarrow<19",
+    "sglang>=0.5.9",
+    "transformers>=4.57.1",
+]
